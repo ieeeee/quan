@@ -1,6 +1,12 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Music", "url": "https://i.imgur.com/8SKZpmz.png"},
+        {"name": "Podcasts", "url": "https://i.imgur.com/mNg8D3q.png"},
+        {"name": "Photos", "url": "https://i.imgur.com/n9AbSig.png"},
+        {"name": "Maps", "url": "https://i.imgur.com/ae4pfEm.png"},
+        {"name": "Weather", "url": "https://i.imgur.com/p1w8HgS.png"},
+        {"name": "Stocks", "url": "https://i.imgur.com/QoX7kqh.png"},
         {"name": "IINA", "url": "https://i.imgur.com/NgAkTSc.png"},
         {"name": "APTV", "url": "https://i.imgur.com/qCqGAcb.png"},
         {"name": "macOS_Network", "url": "https://i.imgur.com/fDV2b8q.png"},
@@ -37,7 +43,7 @@
         {"name": "Calendar", "url": "https://i.imgur.com/tedFK4x.png"},
         {"name": "Reminders", "url": "https://i.imgur.com/Pb0yegg.png"},
         {"name": "Microsoft Word", "url": "https://i.imgur.com/NrQgbRl.png"},
-        {"name": "macOS_WiFi", "url": "https://i.imgur.com/D0gJ5h1.png"},
+        {"name": "macOS_WiFi", "url": "https://i.imgur.com/RPur3As.png"},
         {"name": "macOS_Bluetooth", "url": "https://i.imgur.com/4kUDphe.png"},
         {"name": "macOS_Battery", "url": "https://i.imgur.com/SZEkMLB.png"},
         {"name": "Hammerspoon", "url": "https://i.imgur.com/rdjB9TD.png"},
