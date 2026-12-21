@@ -1,6 +1,12 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "macOS_Sound", "url": "https://i.imgur.com/E0CCDQI.png"},
+        {"name": "macOS_Displays", "url": "https://i.imgur.com/tThIG3D.png"},
+        {"name": "macOS_Notifications", "url": "https://i.imgur.com/peZb8n3.png"},
+        {"name": "macOS_Focus", "url": "https://i.imgur.com/iIp7Kjw.png"},
+        {"name": "macOS_Privacy", "url": "https://i.imgur.com/8lkwP1x.png"},
+        {"name": "macOS_Update", "url": "https://i.imgur.com/uU1bft1.png"},
         {"name": "Music", "url": "https://i.imgur.com/8SKZpmz.png"},
         {"name": "Podcasts", "url": "https://i.imgur.com/mNg8D3q.png"},
         {"name": "Photos", "url": "https://i.imgur.com/n9AbSig.png"},
@@ -44,7 +50,7 @@
         {"name": "Reminders", "url": "https://i.imgur.com/Pb0yegg.png"},
         {"name": "Microsoft Word", "url": "https://i.imgur.com/NrQgbRl.png"},
         {"name": "macOS_WiFi", "url": "https://i.imgur.com/RPur3As.png"},
-        {"name": "macOS_Bluetooth", "url": "https://i.imgur.com/4kUDphe.png"},
+        {"name": "macOS_Bluetooth", "url": "https://i.imgur.com/8lb3UMl.png"},
         {"name": "macOS_Battery", "url": "https://i.imgur.com/SZEkMLB.png"},
         {"name": "Hammerspoon", "url": "https://i.imgur.com/rdjB9TD.png"},
         {"name": "Paseo", "url": "https://i.imgur.com/4oYGjQg.png"},
