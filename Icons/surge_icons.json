@@ -1,6 +1,7 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Hammerspoon", "url": "https://i.imgur.com/LxKQjUV.png"},
         {"name": "Paseo", "url": "https://i.imgur.com/nlGGL0X.png"},
         {"name": "rootshell", "url": "https://i.imgur.com/3hd1Let.png"},
         {"name": "NeoServer", "url": "https://i.imgur.com/ozAmF40.png"},
