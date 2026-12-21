@@ -1,6 +1,7 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "NeoServer", "url": "https://i.imgur.com/ozAmF40.png"},
         {"name": "Redis Insight", "url": "https://i.imgur.com/TwKwL0p.png"},
         {"name": "Fork", "url": "https://i.imgur.com/YNOdSpO.png"},
         {"name": "Warp", "url": "https://i.imgur.com/OOM6z5l.png"},
