@@ -1,6 +1,14 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Messages", "url": "https://i.imgur.com/t6Gx2lZ.png"},
+        {"name": "Mail", "url": "https://i.imgur.com/tiCl8uo.png"},
+        {"name": "FaceTime", "url": "https://i.imgur.com/BGs4rZ7.png"},
+        {"name": "Contacts", "url": "https://i.imgur.com/8h2IgxN.png"},
+        {"name": "Notes", "url": "https://i.imgur.com/FzLKIJl.png"},
+        {"name": "Calendar", "url": "https://i.imgur.com/CdEC3P4.png"},
+        {"name": "Reminders", "url": "https://i.imgur.com/3Q6OI2M.png"},
+        {"name": "Microsoft Word", "url": "https://i.imgur.com/285eoIt.png"},
         {"name": "macOS_WiFi", "url": "https://i.imgur.com/D0gJ5h1.png"},
         {"name": "macOS_Bluetooth", "url": "https://i.imgur.com/4kUDphe.png"},
         {"name": "macOS_Battery", "url": "https://i.imgur.com/SZEkMLB.png"},
