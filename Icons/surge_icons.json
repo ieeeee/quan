@@ -1,6 +1,7 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Obsidian", "url": "https://i.imgur.com/O1MEM0x.png"},
         {"name": "macos-setting", "url": "https://i.imgur.com/ep9O8UT.png"},
         {"name": "OrbStack", "url": "https://i.imgur.com/TmRIB40.png"},
         {"name": "betterdisplay", "url": "https://i.imgur.com/GM8T8Qn.png"},
