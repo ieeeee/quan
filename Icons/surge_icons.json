@@ -1,6 +1,14 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Microsoft Excel", "url": "https://i.imgur.com/4exCRyx.png"},
+        {"name": "Microsoft PowerPoint", "url": "https://i.imgur.com/ApFcg8j.png"},
+        {"name": "1Password 7", "url": "https://i.imgur.com/04pTSST.png"},
+        {"name": "Freeform", "url": "https://i.imgur.com/ReCdiCg.png"},
+        {"name": "Journal", "url": "https://i.imgur.com/jasX7E1.png"},
+        {"name": "Books", "url": "https://i.imgur.com/1xUYZta.png"},
+        {"name": "Noty", "url": "https://i.imgur.com/7we9oUd.png"},
+        {"name": "QuarkCloudDrive", "url": "https://i.imgur.com/k1Pgh1o.png"},
         {"name": "Messages", "url": "https://i.imgur.com/t6Gx2lZ.png"},
         {"name": "Mail", "url": "https://i.imgur.com/tiCl8uo.png"},
         {"name": "FaceTime", "url": "https://i.imgur.com/BGs4rZ7.png"},
