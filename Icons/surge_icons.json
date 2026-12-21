@@ -1,6 +1,7 @@
 {
     "name": "Surge Icons",
     "icons": [
+          {"name": "TailRemote", "url": "https://i.imgur.com/BIiPjgs.png"},
           {"name": "Copilot_M365_Badge", "url": "https://i.imgur.com/vFBMngD.png"},
           {"name": "Copilot_M365", "url": "https://i.imgur.com/tgll29y.png"},
           {"name": "Surge", "url": "https://i.imgur.com/ZOVZACi.png"},
