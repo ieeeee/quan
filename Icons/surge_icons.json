@@ -1,6 +1,11 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "macOS_FullDiskAccess", "url": "https://i.imgur.com/l7DzZSo.png"},
+        {"name": "macOS_TouchID", "url": "https://i.imgur.com/vqVFbsT.png"},
+        {"name": "macOS_TimeMachine", "url": "https://i.imgur.com/WubMRkT.png"},
+        {"name": "macOS_Printers", "url": "https://i.imgur.com/5s8g2mI.png"},
+        {"name": "macOS_AppleID", "url": "https://i.imgur.com/EInLirF.png"},
         {"name": "macOS_Appearance", "url": "https://i.imgur.com/FOhtHw7.png"},
         {"name": "macOS_Wallpaper", "url": "https://i.imgur.com/hgVx5nb.png"},
         {"name": "macOS_AirDrop", "url": "https://i.imgur.com/8piemDV.png"},
