@@ -1,6 +1,8 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "OrbStack", "url": "https://i.imgur.com/TmRIB40.png"},
+        {"name": "betterdisplay", "url": "https://i.imgur.com/GM8T8Qn.png"},
         {"name": "wechat", "url": "https://i.imgur.com/wJImnE1.png"},
         {"name": "infuse", "url": "https://i.imgur.com/kwLANEc.png"},
         {"name": "SurgePro", "url": "https://i.imgur.com/lVthYHc.png"},
