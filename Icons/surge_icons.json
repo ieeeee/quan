@@ -1,6 +1,9 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "macOS_WiFi", "url": "https://i.imgur.com/D0gJ5h1.png"},
+        {"name": "macOS_Bluetooth", "url": "https://i.imgur.com/4kUDphe.png"},
+        {"name": "macOS_Battery", "url": "https://i.imgur.com/SZEkMLB.png"},
         {"name": "Hammerspoon", "url": "https://i.imgur.com/LxKQjUV.png"},
         {"name": "Paseo", "url": "https://i.imgur.com/nlGGL0X.png"},
         {"name": "rootshell", "url": "https://i.imgur.com/3hd1Let.png"},
