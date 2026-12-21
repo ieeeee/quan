@@ -1,6 +1,8 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "macOS_Network", "url": "https://i.imgur.com/fDV2b8q.png"},
+        {"name": "macOS_VPN", "url": "https://i.imgur.com/aurVdE5.png"},
         {"name": "Mac Mouse Fix", "url": "https://i.imgur.com/PUrhAX6.png"},
         {"name": "App Store", "url": "https://i.imgur.com/qQHUcfw.png"},
         {"name": "Dictionary", "url": "https://i.imgur.com/B5M0JVq.png"},
