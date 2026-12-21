@@ -1,6 +1,14 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Mac Mouse Fix", "url": "https://i.imgur.com/PUrhAX6.png"},
+        {"name": "App Store", "url": "https://i.imgur.com/qQHUcfw.png"},
+        {"name": "Dictionary", "url": "https://i.imgur.com/B5M0JVq.png"},
+        {"name": "Font Book", "url": "https://i.imgur.com/AuW4bMK.png"},
+        {"name": "FindMy", "url": "https://i.imgur.com/9cAatyk.png"},
+        {"name": "App Cleaner 10", "url": "https://i.imgur.com/sN37Knl.png"},
+        {"name": "Mole", "url": "https://i.imgur.com/zLainII.png"},
+        {"name": "QR Pro", "url": "https://i.imgur.com/xpSfxC9.png"},
         {"name": "Tailscale", "url": "https://i.imgur.com/VfO7zNV.png"},
         {"name": "Windows App", "url": "https://i.imgur.com/rWCprKb.png"},
         {"name": "Screen Sharing", "url": "https://i.imgur.com/SeLgUd4.png"},
