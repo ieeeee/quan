@@ -1,6 +1,14 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Tailscale", "url": "https://i.imgur.com/VfO7zNV.png"},
+        {"name": "Windows App", "url": "https://i.imgur.com/rWCprKb.png"},
+        {"name": "Screen Sharing", "url": "https://i.imgur.com/SeLgUd4.png"},
+        {"name": "Shortcuts", "url": "https://i.imgur.com/JVuvwVO.png"},
+        {"name": "CleanShot X", "url": "https://i.imgur.com/YlKVzrM.png"},
+        {"name": "PopClip", "url": "https://i.imgur.com/XSONEUF.png"},
+        {"name": "Loop", "url": "https://i.imgur.com/qxt3jRZ.png"},
+        {"name": "Itsycal", "url": "https://i.imgur.com/0dmw3C4.png"},
         {"name": "Microsoft Excel", "url": "https://i.imgur.com/4exCRyx.png"},
         {"name": "Microsoft PowerPoint", "url": "https://i.imgur.com/ApFcg8j.png"},
         {"name": "1Password 7", "url": "https://i.imgur.com/04pTSST.png"},
