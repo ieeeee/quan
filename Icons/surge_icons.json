@@ -1,6 +1,7 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "Warp", "url": "https://i.imgur.com/OOM6z5l.png"},
         {"name": "Xcode", "url": "https://i.imgur.com/zHalTFi.png"},
         {"name": "Obsidian", "url": "https://i.imgur.com/O1MEM0x.png"},
         {"name": "macos-setting", "url": "https://i.imgur.com/ep9O8UT.png"},
