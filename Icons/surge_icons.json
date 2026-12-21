@@ -1,6 +1,12 @@
 {
     "name": "Surge Icons",
     "icons": [
+        {"name": "wechat", "url": "https://i.imgur.com/wJImnE1.png"},
+        {"name": "infuse", "url": "https://i.imgur.com/kwLANEc.png"},
+        {"name": "SurgePro", "url": "https://i.imgur.com/lVthYHc.png"},
+        {"name": "DeepSeek", "url": "https://i.imgur.com/IJAXQg3.png"},
+        {"name": "vscode", "url": "https://i.imgur.com/44C7dBO.png"},
+        {"name": "antigravity", "url": "https://i.imgur.com/vc067Ue.png"},
         {"name": "LxyLogo", "url": "https://i.imgur.com/jIk5uD8.png"},
         {"name": "AmyTele", "url": "https://i.imgur.com/IARUOGU.png"},
         {"name": "TailRemote", "url": "https://i.imgur.com/BIiPjgs.png"},
